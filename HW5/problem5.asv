@@ -1,0 +1,11 @@
+clear;
+close all
+dbstop if error
+
+% Will Guy
+% EE 744
+% HW5
+% Problem 5
+
+
+% Set parity matrix H
